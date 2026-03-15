@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shravani Jayade | Portfolio</title>
+    <meta
+      name="description"
+      content="Shravani Jayade - AI & Data Science student, web developer, and data analyst."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ["Playfair Display", "serif"],
+              body: ["Space Grotesk", "sans-serif"],
+            },
+            colors: {
+              ink: "var(--text)",
+              mist: "#e2e8f0",
+              glass: "rgba(255,255,255,0.15)",
+              glassDark: "rgba(15,23,42,0.65)",
+              accent: "var(--accent)",
+              accentSoft: "var(--secondary)",
+              midnight: "var(--bg)",
+            },
+            boxShadow: {
+              glow: "0 10px 30px rgba(34, 211, 238, 0.2)",
+            },
+            backgroundImage: {
+              aurora:
+                "radial-gradient(circle at 10% 20%, rgba(34, 211, 238, 0.35), transparent 55%), radial-gradient(circle at 80% 10%, rgba(59, 130, 246, 0.25), transparent 50%), radial-gradient(circle at 30% 90%, rgba(236, 72, 153, 0.25), transparent 45%)",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --primary: #6366f1;
+        --secondary: #38bdf8;
+        --text: #0f172a;
+        --accent: #22d3ee;
+        color-scheme: light;
+      }
+      .dark {
+        --bg: #0f172a;
+        --primary: #6366f1;
+        --secondary: #38bdf8;
+        --text: #e5e7eb;
+        --accent: #22d3ee;
+        color-scheme: dark;
+      }
+      .hero-grid {
+        background-image: linear-gradient(
+            rgba(255, 255, 255, 0.12) 1px,
+            transparent 1px
+          ),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+        background-size: 40px 40px;
+        mask-image: radial-gradient(circle at top, black 40%, transparent 75%);
+      }
+    </style>
+  </head>
+  <body class="font-body bg-[var(--bg)] text-[var(--text)]">
+    <div id="root"></div>
+
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/framer-motion@10.18.0/dist/framer-motion.umd.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" src="./app.jsx"></script>
+  </body>
+</html>
+
